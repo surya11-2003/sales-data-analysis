@@ -1,6 +1,6 @@
 # 📊 Sales Data Analysis Dashboard
 
-### End-to-End Sales Analytics Pipeline using Python, Pandas & Power BI
+### End-to-End Sales Analytics Pipeline using Python, Pandas & PowerBI
 
 An end-to-end data analytics project that transforms raw sales data into an interactive Power BI dashboard. The project uses Python and Pandas for data cleaning, transformation, validation and feature engineering, followed by business analysis and visualization in Power BI.
 
@@ -39,7 +39,7 @@ Manually cleaning and analyzing this data can:
 - Make trend analysis difficult
 - Delay business decisions
 
-This project addresses these problems by creating a repeatable Python-based data preparation workflow and an interactive Power BI dashboard.
+This project addresses these problems by creating a repeatable Python-based data preparation workflow and an interactive PowerBI dashboard.
 
 ---
 
@@ -60,7 +60,7 @@ Cleaned Dataset
        ↓
 Exploratory Data Analysis
        ↓
-Power BI
+PowerBI
        ↓
 Interactive Dashboard
        ↓
